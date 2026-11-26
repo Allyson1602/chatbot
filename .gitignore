@@ -1,0 +1,60 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+TestResults/
+coverage/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Next.js / Node.js
+**/node_modules/
+**/.next/
+**/out/
+**/dist/
+**/build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+*.pem
+secrets/
+
+# IDEs and OS files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker and local runtime
+docker-compose.override.yml
+*.log
+logs/
+
+# Local Spec Kit state and agent artifacts
+.specify/feature.json
+.agents/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak

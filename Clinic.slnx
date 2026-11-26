@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Clinic.Api/Clinic.Api.csproj" />
+    <Project Path="src/Clinic.Application/Clinic.Application.csproj" />
+    <Project Path="src/Clinic.Contracts/Clinic.Contracts.csproj" />
+    <Project Path="src/Clinic.Domain/Clinic.Domain.csproj" />
+    <Project Path="src/Clinic.Infrastructure/Clinic.Infrastructure.csproj" />
+    <Project Path="src/Clinic.Worker/Clinic.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Clinic.Api.ContractTests/Clinic.Api.ContractTests.csproj" />
+    <Project Path="tests/Clinic.Application.Tests/Clinic.Application.Tests.csproj" />
+    <Project Path="tests/Clinic.Domain.Tests/Clinic.Domain.Tests.csproj" />
+    <Project Path="tests/Clinic.EndToEndTests/Clinic.EndToEndTests.csproj" />
+    <Project Path="tests/Clinic.Infrastructure.IntegrationTests/Clinic.Infrastructure.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
